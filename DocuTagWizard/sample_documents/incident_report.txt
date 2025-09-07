@@ -1,0 +1,67 @@
+IT Security Incident Report
+Incident ID: INC-2025-0089
+Date Created: January 18, 2025
+Priority: High
+Status: Resolved
+
+INCIDENT SUMMARY
+Unauthorized access attempt detected on production database server between 14:30 - 14:45 EST on January 18, 2025.
+
+INCIDENT DETAILS
+
+Detection Method: Automated monitoring system alert
+Affected Systems: 
+- Production database server (DB-PROD-01)
+- User authentication system
+- Customer data repository
+
+Initial Discovery:
+Security monitoring system triggered alert for suspicious login activity from IP address 192.168.1.100. Multiple failed authentication attempts followed by successful login using compromised credentials.
+
+IMPACT ASSESSMENT
+
+Systems Affected: Customer database (read-only access gained)
+Data Compromised: No evidence of data exfiltration
+Business Impact: Minimal - systems remained operational
+Users Affected: Approximately 1,200 customer records potentially exposed
+
+RESPONSE ACTIONS TAKEN
+
+Immediate Response (14:45 - 15:00):
+1. Blocked suspicious IP address
+2. Disabled compromised user account
+3. Initiated incident response procedure
+4. Notified IT Security team and management
+
+Investigation Phase (15:00 - 17:30):
+1. Forensic analysis of system logs
+2. Review of access patterns and data queries
+3. Vulnerability assessment of affected systems
+4. Interview with account owner
+
+RESOLUTION
+
+Root Cause: Phishing attack resulted in credential compromise
+Resolution Actions:
+- Password reset for all administrative accounts
+- Enhanced monitoring rules implemented
+- Mandatory security awareness training scheduled
+- Two-factor authentication enforced
+
+LESSONS LEARNED
+
+1. Need for proactive phishing awareness training
+2. Faster incident detection capabilities required  
+3. Automated account lockout after failed attempts
+4. Regular review of administrative privileges
+
+FOLLOW-UP ACTIONS
+
+1. Security team to conduct penetration testing - Due: Feb 1
+2. HR to schedule mandatory security training - Due: Feb 15
+3. IT to implement enhanced monitoring - Due: Jan 25
+4. Review and update incident response procedures - Due: Feb 10
+
+Report prepared by: IT Security Team
+Reviewed by: Chief Information Security Officer
+Final approval: IT Director

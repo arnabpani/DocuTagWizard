@@ -1,0 +1,54 @@
+Project Steering Committee Meeting Minutes
+Meeting ID: MSC-2025-003
+Date: January 15, 2025
+Time: 2:00 PM - 3:30 PM EST
+
+ATTENDEES
+- Sarah Johnson, Project Manager (Chair)
+- Michael Chen, IT Director  
+- Lisa Rodriguez, Business Analyst
+- David Kim, Technical Lead
+- Amanda Taylor, Quality Assurance Manager
+
+AGENDA ITEMS DISCUSSED
+
+1. Project Status Update
+Current milestone completion: 75%
+Key deliverables on track for Q1 2025 completion
+Budget utilization: 68% of allocated funds
+
+2. Risk Assessment Review
+- Identified dependency on third-party API integration
+- Resource allocation concerns for testing phase
+- Mitigation strategies approved by committee
+
+3. Change Requests
+CR-2025-001: Additional security requirements
+- Impact: 2-week delay, $15K additional cost
+- Decision: APPROVED pending security audit
+
+CR-2025-002: User interface modifications
+- Impact: 1-week delay, minimal cost
+- Decision: DEFERRED to next sprint
+
+4. Quality Assurance Update
+- Test plan review completed
+- Automated testing framework 90% implemented
+- UAT scheduled for February 2025
+
+ACTION ITEMS
+1. Michael Chen: Finalize API integration timeline by Jan 22
+2. Lisa Rodriguez: Update project requirements document
+3. David Kim: Complete security vulnerability assessment
+4. Amanda Taylor: Prepare UAT test scenarios
+5. Sarah Johnson: Schedule stakeholder review meeting
+
+NEXT MEETING
+Date: February 5, 2025
+Time: 2:00 PM EST
+Location: Conference Room B / Virtual
+
+Meeting adjourned at 3:30 PM EST.
+
+Minutes recorded by: Sarah Johnson
+Approved by: IT Steering Committee

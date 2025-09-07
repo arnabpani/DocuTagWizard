@@ -1,0 +1,23 @@
+Information Security Policy - Version 2.1
+
+Corporate Policy Document
+Effective Date: January 2025
+
+1. PURPOSE AND SCOPE
+This Information Security Policy establishes the framework for protecting organizational data and IT systems. This policy applies to all employees, contractors, and third-party vendors who access company resources.
+
+2. DATA CLASSIFICATION
+All data must be classified according to sensitivity levels:
+- Public: Information available to general public
+- Internal: Information for internal use only
+- Confidential: Sensitive business information
+- Restricted: Highly sensitive information requiring special handling
+
+3. ACCESS CONTROLS
+Access to systems and data must follow the principle of least privilege. All access requests must be approved by the data owner and IT security team.
+
+4. INCIDENT RESPONSE
+All security incidents must be reported immediately to the IT Security team at security@company.com. Incident response procedures must be followed according to the established workflow.
+
+5. COMPLIANCE
+This policy ensures compliance with ISO 27001, GDPR, and other applicable regulations.

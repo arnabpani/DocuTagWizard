@@ -1,0 +1,57 @@
+User Manual - Customer Management System
+Version 3.2
+Published: January 2025
+
+GETTING STARTED
+
+Welcome to the Customer Management System user manual. This guide will help you navigate and use all features of the application effectively.
+
+SYSTEM REQUIREMENTS
+- Windows 10 or macOS 10.15+
+- Minimum 4GB RAM
+- 500MB available disk space
+- Internet connection required
+
+INSTALLATION INSTRUCTIONS
+
+1. Download the installer from the official website
+2. Run the installer as administrator
+3. Follow the installation wizard
+4. Launch the application from desktop shortcut
+
+USER INTERFACE OVERVIEW
+
+Main Dashboard
+- Customer list view on the left panel
+- Customer details in the center panel
+- Quick actions toolbar at the top
+- Status indicators in the bottom bar
+
+Navigation Menu
+- File: Create, open, save operations
+- Edit: Customer information editing
+- View: Display options and filters
+- Tools: Settings and preferences
+- Help: Documentation and support
+
+BASIC OPERATIONS
+
+Adding New Customers
+1. Click "Add Customer" button
+2. Fill required fields (Name, Email, Phone)
+3. Optional: Add additional details
+4. Click "Save" to create customer record
+
+Searching Customers
+- Use search bar at top of customer list
+- Search by name, email, phone, or customer ID
+- Use filters for advanced search options
+
+TROUBLESHOOTING
+
+Common Issues:
+- Login problems: Check credentials and internet connection
+- Slow performance: Close other applications, restart software
+- Data not saving: Ensure sufficient disk space
+
+For technical support, contact support@company.com or call 1-800-555-0123.

@@ -1,0 +1,43 @@
+How to Train the ML Model on Documents
+Simple Training Steps:
+Prepare Your Training Documents
+
+Create a folder with your documents (PDF, Word, or text files)
+Make sure documents represent different types you want to classify
+Minimum 10-20 documents recommended for basic training
+Run the Training Command
+
+python main.py --train-ml your_documents_folder --taxonomy-file taxonomy.xlsx --model-type random_forest
+Training Process
+
+System extracts text from all documents
+Applies current taxonomy rules to create training labels
+Builds ML models for each classification category
+Saves trained models for future use
+Choose ML Algorithm (optional)
+
+random_forest (default, most accurate)
+naive_bayes (fastest)
+svm (good for small datasets)
+Note: Training requires at least 2 examples per classification type. With small datasets, the system will automatically fall back to rule-based classification.
+
+🧪 How to Test the Project
+Quick Testing Steps:
+Test Single Document
+
+python main.py --single-file document.pdf --taxonomy-file taxonomy.xlsx
+Test Multiple Documents
+
+python main.py --input-dir test_folder --taxonomy-file taxonomy.xlsx --output-file results.xlsx
+Check System Information
+
+python main.py --info --taxonomy-file taxonomy.xlsx
+View Results
+
+Check console output for immediate results
+Open the Excel file for detailed analysis
+Review classification scores and confidence levels
+Testing Options:
+Rule-based only: Add --disable-ml flag
+Lower threshold: Add --min-score 0.3 for more tags
+Detailed explanation: Use --explain document.pdf --explain-facet GenericType
